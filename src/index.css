@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f5f4ef;
+  --color-surface: #ffffff;
+  --color-sunken: #f1efe9;
+  --color-ink: #161616;
+  --color-muted: #6b6a64;
+  --color-faint: #a3a29b;
+  --color-line: #e5e3dc;
+  --color-line-strong: #d2cfc5;
+
+  --color-sidebar: #161616;
+  --color-sidebar-hover: #232323;
+  --color-sidebar-active: #2a2a2a;
+  --color-sidebar-text: #a8a7a1;
+
+  --color-accent: #e8533a;
+  --color-accent-strong: #c9402a;
+  --color-accent-deep: #b03520;
+  --color-accent-soft: #fdeae5;
+  --color-signal: #c9402a;
+  --color-signal-soft: #fdeae5;
+
+  --color-danger: #b4321f;
+  --color-danger-soft: #fce6e1;
+  --color-ok: #1f7a45;
+  --color-ok-soft: #e0f2e6;
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fbeed3;
+  --color-info: #3b47b8;
+  --color-info-soft: #e8ebfb;
+  --color-info-line: #d3d8f6;
+
+  --color-dot-done: #3f9d5e;
+  --color-dot-planned: #4f5bd5;
+  --color-dot-blocker: #d98a1c;
+
+  --color-tint-1: #fde6da;
+  --color-tint-1-ink: #b8461d;
+  --color-tint-2: #e6e9fb;
+  --color-tint-2-ink: #3b47b8;
+  --color-tint-3: #dcf1e3;
+  --color-tint-3-ink: #1f7a45;
+  --color-tint-4: #fbeed3;
+  --color-tint-4-ink: #8a5a00;
+  --color-tint-5: #fbe1ea;
+  --color-tint-5-ink: #a8285a;
+
+  --font-sans:
+    Inter, 'Geist', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono:
+    'Geist Mono', 'JetBrains Mono', 'Cascadia Mono', ui-monospace, 'SF Mono', Consolas,
+    monospace;
+
+  --radius-card: 0.625rem;
+  --radius-control: 0.5rem;
+  --shadow-pop: 0 8px 24px -12px rgb(22 22 22 / 0.35);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.01em;
+  }
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent-strong);
+    outline-offset: 2px;
+    border-radius: 0.375rem;
+  }
+  :is(.on-dark) :focus-visible {
+    outline-color: #fff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
